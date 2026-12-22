@@ -6,12 +6,16 @@ Built as a lightweight, zero-dependency, single-file web wallpaper for Windows l
 
 ---
 
-## Themes Included
+## Themes Included (6 Themes)
 
 | Theme | Entry File | Ready-to-Import ZIP | Style |
 | --- | --- | --- | --- |
-| **Standard (Orbital)** | `standar.html` | `google-antigravity-wallpaper.zip` | Precision counter-rotating hairline orbital rings & subtle antigravity pulse |
-| **Black Hole (Event Horizon)** | `themes/black-hole/black-hole.html` | `themes/black-hole/google-antigravity-black-hole.zip` | Relativistic tilted accretion disk, gravitationally lensed photon ring, tidal star capture & spaghettification, and absorption flashes |
+| **1. Standard (Orbital)** | `standar.html` | `google-antigravity-wallpaper.zip` | Precision counter-rotating hairline orbital rings & subtle antigravity pulse |
+| **2. Black Hole (Event Horizon)** | `themes/black-hole/black-hole.html` | `themes/black-hole/google-antigravity-black-hole.zip` | Relativistic tilted accretion disk, gravitationally lensed photon ring, tidal star capture & spaghettification, and absorption flashes |
+| **3. Monochrome Stealth** | `themes/monochrome-stealth/monochrome-stealth.html` | `themes/monochrome-stealth/google-antigravity-monochrome-stealth.zip` | 100% all-black & brushed titanium-silver monochrome emblem, pure white stars, and precision bezel ticks |
+| **4. Solar Eclipse** | `themes/solar-eclipse/solar-eclipse.html` | `themes/solar-eclipse/google-antigravity-solar-eclipse.zip` | Pitch-black lunar shadow core with streaming cold-silver solar corona plumes and a subtle diamond-ring glint |
+| **5. Spacetime Grid** | `themes/spacetime-grid/spacetime-grid.html` | `themes/spacetime-grid/google-antigravity-spacetime-grid.zip` | Interactive relativistic 3D gravity-well mesh that curves under the emblem and ripples on cursor hover & click |
+| **6. Deep Space Warp** | `themes/deep-space-warp/deep-space-warp.html` | `themes/deep-space-warp/google-antigravity-deep-space-warp.zip` | Smooth 3D forward starfield cruise with cursor steering and click warp-impulse boost |
 
 ---
 
@@ -54,10 +58,12 @@ Lightweight Windows 10/11 live wallpaper engine written in Rust with low RAM/GPU
 | --- | --- |
 | `standar.html` | **Standard theme** — self-contained live wallpaper with embedded base64 assets |
 | `google-antigravity-wallpaper.zip` | Ready-to-import archive for the Standard theme |
-| `themes/black-hole/black-hole.html` | **Black Hole theme** — self-contained live wallpaper with accretion disk, photon ring & tidal star absorption |
-| `themes/black-hole/google-antigravity-black-hole.zip` | Ready-to-import archive for the Black Hole theme |
-| `project.json` | Manifest for **Frame Rust** and **Wallpaper Engine** |
-| `LivelyInfo.json` | Manifest for **Lively Wallpaper** |
+| `themes/black-hole/` | **Black Hole theme** (`black-hole.html`, manifests, `.zip`) |
+| `themes/monochrome-stealth/` | **Monochrome Stealth theme** (`monochrome-stealth.html`, manifests, `.zip`) |
+| `themes/solar-eclipse/` | **Solar Eclipse theme** (`solar-eclipse.html`, manifests, `.zip`) |
+| `themes/spacetime-grid/` | **Spacetime Grid theme** (`spacetime-grid.html`, manifests, `.zip`) |
+| `themes/deep-space-warp/` | **Deep Space Warp theme** (`deep-space-warp.html`, manifests, `.zip`) |
+| `project.json` / `LivelyInfo.json` | Manifests for **Frame Rust**, **Wallpaper Engine**, and **Lively Wallpaper** |
 | `image.png` | Source Google Antigravity emblem (transparent PNG) |
 | `google-antigravity-logo-on-a-black-background.png` | Source Google Antigravity wordmark (transparent PNG) |
 

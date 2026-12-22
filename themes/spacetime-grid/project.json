@@ -1,0 +1,17 @@
+{
+  "title": "Google Antigravity \u2014 Spacetime Grid",
+  "description": "Pitch-black animated wallpaper with an interactive 3D relativistic spacetime gravity-well grid.",
+  "file": "spacetime-grid.html",
+  "preview": "../../image.png",
+  "type": "web",
+  "general": {
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0 0 0"
+      }
+    }
+  }
+}

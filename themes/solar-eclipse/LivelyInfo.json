@@ -1,0 +1,14 @@
+{
+  "AppVersion": "2.0.0.0",
+  "Title": "Google Antigravity \u2014 Solar Eclipse",
+  "Thumbnail": "image.png",
+  "Preview": "image.png",
+  "Desc": "Pitch-black animated starfield wallpaper with a total solar eclipse corona and diamond-ring glint.",
+  "Author": "Antigravity",
+  "License": "MIT",
+  "Contact": "",
+  "Type": 1,
+  "FileName": "solar-eclipse.html",
+  "Arguments": null,
+  "IsAbsolutePath": false
+}

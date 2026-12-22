@@ -1,0 +1,14 @@
+{
+  "AppVersion": "2.0.0.0",
+  "Title": "Google Antigravity \u2014 Spacetime Grid",
+  "Thumbnail": "image.png",
+  "Preview": "image.png",
+  "Desc": "Pitch-black animated wallpaper with an interactive 3D relativistic spacetime gravity-well grid.",
+  "Author": "Antigravity",
+  "License": "MIT",
+  "Contact": "",
+  "Type": 1,
+  "FileName": "spacetime-grid.html",
+  "Arguments": null,
+  "IsAbsolutePath": false
+}

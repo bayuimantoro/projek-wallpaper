@@ -1,0 +1,14 @@
+{
+  "AppVersion": "2.0.0.0",
+  "Title": "Google Antigravity \u2014 Deep Space Warp",
+  "Thumbnail": "image.png",
+  "Preview": "image.png",
+  "Desc": "Pitch-black 3D forward starfield cruise wallpaper with click warp-impulse physics.",
+  "Author": "Antigravity",
+  "License": "MIT",
+  "Contact": "",
+  "Type": 1,
+  "FileName": "deep-space-warp.html",
+  "Arguments": null,
+  "IsAbsolutePath": false
+}
