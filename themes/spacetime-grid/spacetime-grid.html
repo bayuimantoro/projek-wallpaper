@@ -223,15 +223,16 @@
 
       // Draw relativistic curved spacetime grid
       function drawSpacetimeGrid(t) {
-        const cols = 30;
-        const rows = 18;
+        const cols = 34;
+        const rows = 20;
         const spacingX = width / (cols - 4);
         const spacingY = height / (rows - 4);
-        const wellX = cx - pointer.x * 16;
-        const wellY = cy - pointer.y * 12;
-        const wellR = Math.min(width, height) * 0.42;
+        const wellX = cx - pointer.x * 14;
+        const wellY = cy - pointer.y * 10;
+        const wellR = Math.min(width, height) * 0.44;
+        const wellRSq = wellR * wellR * 0.52;
 
-        // Precompute warped mesh points
+        // Precompute smoothly warped mesh points (diffeomorphic — never folds or tangles)
         const grid = new Array(rows);
         for (let r = 0; r < rows; r++) {
           const rowPts = new Array(cols);
@@ -239,35 +240,36 @@
           for (let c = 0; c < cols; c++) {
             const baseX = (c - 2) * spacingX;
 
-            // Central gravity well curvature
+            // Central gravity well curvature: proportional to dx/dy so center never pinches
             const dx = baseX - wellX;
             const dy = baseY - wellY;
-            const dist = Math.hypot(dx, dy) + 0.001;
-            const wellFactor = Math.exp(-(dist * dist) / (wellR * wellR * 0.55));
-            const breath = reducedMotion ? 1 : 0.88 + 0.12 * Math.sin(t * 0.75 - dist * 0.006);
+            const dSq = dx * dx + dy * dy;
+            const dist = Math.sqrt(dSq);
+            const wellFactor = Math.exp(-dSq / wellRSq);
+            const breath = reducedMotion ? 1 : 0.90 + 0.10 * Math.sin(t * 0.75 - dist * 0.0055);
+            const pull = wellFactor * 0.24 * breath;
 
-            // Pull vertices subtly inward + dip downward for 3D gravity-well feel
-            let wx = baseX - (dx / dist) * wellFactor * 44 * breath;
-            let wy = baseY - (dy / dist) * wellFactor * 44 * breath + wellFactor * 36 * breath;
+            let wx = baseX - dx * pull;
+            let wy = baseY - dy * pull + wellFactor * 24 * breath;
 
             // Gentle ambient wave
             if (!reducedMotion) {
-              wy += Math.sin(baseX * 0.007 + t * 0.8) * Math.cos(baseY * 0.007 + t * 0.6) * 4.5;
+              wy += Math.sin(baseX * 0.0065 + t * 0.75) * Math.cos(baseY * 0.0065 + t * 0.55) * 3.8;
             }
 
-            // Cursor local gravity dent
+            // Smooth cursor local gravity dent (proportional to cdx/cdy — never folds)
             if (!reducedMotion && pointer.hoverAlpha > 0.01) {
               const cdx = wx - pointer.clientX;
               const cdy = wy - pointer.clientY;
-              const cDist = Math.hypot(cdx, cdy) + 0.001;
-              if (cDist < 190) {
-                const cf = Math.pow(1 - cDist / 190, 2) * pointer.hoverAlpha;
-                wx -= (cdx / cDist) * cf * 18;
-                wy -= (cdy / cDist) * cf * 18;
+              const cdSq = cdx * cdx + cdy * cdy;
+              if (cdSq < 210 * 210) {
+                const cf = Math.exp(-cdSq / (155 * 155 * 0.42)) * 0.18 * pointer.hoverAlpha;
+                wx -= cdx * cf;
+                wy -= cdy * cf;
               }
             }
 
-            // Click spacetime shockwaves
+            // Click spacetime shockwaves (damped near origin so it never pinches)
             for (let k = 0; k < ripples.length; k++) {
               const rp = ripples[k];
               const prog = rp.life / rp.maxLife;
@@ -276,8 +278,9 @@
               const rdy = wy - rp.y;
               const rDist = Math.hypot(rdx, rdy) + 0.001;
               const band = Math.abs(rDist - waveR);
-              if (band < 70) {
-                const amp = (1 - band / 70) * (1 - prog) * 18;
+              if (band < 72) {
+                const originFade = Math.min(1, rDist / 32);
+                const amp = (1 - band / 72) * (1 - prog) * 14 * originFade;
                 wx += (rdx / rDist) * amp;
                 wy += (rdy / rDist) * amp;
               }
