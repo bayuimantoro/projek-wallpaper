@@ -1,0 +1,17 @@
+{
+  "title": "Google Antigravity \u2014 Black Hole",
+  "description": "Dark minimalist pitch-black animated starfield wallpaper with a relativistic black hole accretion disk behind the Google Antigravity emblem.",
+  "file": "black-hole.html",
+  "preview": "../../image.png",
+  "type": "web",
+  "general": {
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0 0 0"
+      }
+    }
+  }
+}
