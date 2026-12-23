@@ -6,7 +6,7 @@ Built as a lightweight, zero-dependency, single-file web wallpaper for Windows l
 
 ---
 
-## Themes Included (6 Themes)
+## Themes Included (7 Themes)
 
 | Theme | Entry File | Ready-to-Import ZIP | Style |
 | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ Built as a lightweight, zero-dependency, single-file web wallpaper for Windows l
 | **4. Solar Eclipse** | `themes/solar-eclipse/solar-eclipse.html` | `themes/solar-eclipse/google-antigravity-solar-eclipse.zip` | Pitch-black lunar shadow core with streaming cold-silver solar corona plumes and a subtle diamond-ring glint |
 | **5. Spacetime Grid** | `themes/spacetime-grid/spacetime-grid.html` | `themes/spacetime-grid/google-antigravity-spacetime-grid.zip` | Interactive relativistic 3D gravity-well mesh that curves under the emblem and ripples on cursor hover & click |
 | **6. Deep Space Warp** | `themes/deep-space-warp/deep-space-warp.html` | `themes/deep-space-warp/google-antigravity-deep-space-warp.zip` | Smooth 3D forward starfield cruise with cursor steering and click warp-impulse boost |
+| **7. Solar Core (Sun)** | `themes/sun/sun.html` | `themes/sun/google-antigravity-sun.zip` | Procedural living sun with counter-rotating photosphere granulation, sunspots, plasma prominence loops, solar flares, coronal streamers, and limb darkening |
 
 ---
 
@@ -63,6 +64,7 @@ Lightweight Windows 10/11 live wallpaper engine written in Rust with low RAM/GPU
 | `themes/solar-eclipse/` | **Solar Eclipse theme** (`solar-eclipse.html`, manifests, `.zip`) |
 | `themes/spacetime-grid/` | **Spacetime Grid theme** (`spacetime-grid.html`, manifests, `.zip`) |
 | `themes/deep-space-warp/` | **Deep Space Warp theme** (`deep-space-warp.html`, manifests, `.zip`) |
+| `themes/sun/` | **Solar Core (Sun) theme** (`sun.html`, manifests, `.zip`) |
 | `project.json` / `LivelyInfo.json` | Manifests for **Frame Rust**, **Wallpaper Engine**, and **Lively Wallpaper** |
 | `image.png` | Source Google Antigravity emblem (transparent PNG) |
 | `google-antigravity-logo-on-a-black-background.png` | Source Google Antigravity wordmark (transparent PNG) |

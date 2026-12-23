@@ -1,0 +1,14 @@
+{
+  "AppVersion": "2.0.0.0",
+  "Title": "Google Antigravity \u2014 Solar Core",
+  "Thumbnail": "image.png",
+  "Preview": "image.png",
+  "Desc": "Pitch-black animated wallpaper with a living procedural sun: boiling photosphere, sunspots, prominences, flares, and coronal streamers.",
+  "Author": "Antigravity",
+  "License": "MIT",
+  "Contact": "",
+  "Type": 1,
+  "FileName": "sun.html",
+  "Arguments": null,
+  "IsAbsolutePath": false
+}
